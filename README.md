@@ -52,6 +52,10 @@ Implemented and tested four custom Wazuh detection rules:
 | 100102 | Administrator Group Modification | 15 |
 | 100103 | Local Account Creation | 15 |
 
+[View Custom Detection Rules (XML)](custom_detection_rules.xml)
+
+**Note:** The Administrator Group Modification rule contains a placeholder SID. Replace it with the appropriate test user SID before deploying the rule.
+
 ## Screenshots & Evidence
 
 ### 1. Wazuh Overview
@@ -79,6 +83,5 @@ Implemented and tested four custom Wazuh detection rules:
 - Creating and testing custom detection rules.
 - Investigating security alerts.
 - Mapping detections to MITRE ATT&CK techniques.
-
 ## Disclaimer
 This project was developed for educational purposes in an isolated home lab environment. All security activities were controlled simulations and did not target real systems.
